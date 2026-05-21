@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Neon Dash Runner</title>
+    <link rel="stylesheet" href="src/styles.css">
+  </head>
+  <body>
+    <main class="shell" aria-label="Neon Dash Runner game">
+      <section class="game-wrap">
+        <canvas id="game" width="1280" height="720" aria-label="Neon Dash Runner canvas"></canvas>
+        <div class="hud" aria-hidden="true">
+          <div class="hud__row hud__row--level">
+            <span id="levelName">Level 1</span>
+          </div>
+          <div class="hud__row">
+            <span id="attempts">Attempt 1</span>
+            <span id="score">Score 0</span>
+            <span id="progress">0%</span>
+          </div>
+          <div class="meter">
+            <span id="meterFill"></span>
+          </div>
+          <div class="hud__row hud__row--quiet">
+            <span id="best">Best 0%</span>
+            <span>Space / click / tap</span>
+          </div>
+        </div>
+        <div class="overlay" id="overlay">
+          <h1>Neon Dash Runner</h1>
+          <p id="overlayText">Press Space, click, or tap to jump into the run.</p>
+          <button id="startButton" type="button">Start Run</button>
+        </div>
+      </section>
+    </main>
+    <script src="src/game.js" defer></script>
+  </body>
+</html>
